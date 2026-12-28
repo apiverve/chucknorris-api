@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_chucknorris: ^1.2.8
+  apiverve_chucknorris: ^1.2.9
 ```
 
 Then run:
